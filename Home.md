@@ -2,9 +2,9 @@ Welcome to the Unity Best Practices wiki!
 
 This wiki is meant to provide a consistent style guide and useful best practices and tips for Unity users. The following pages are provided:
 
-- [Style Guidelines]()
-- [Best Practices]()
-- [Helpful Tips]()
+- [Style Guidelines](https://github.com/ConficturaStudios/unity-best-practices/wiki/Style-Guidelines)
+- [Best Practices](https://github.com/ConficturaStudios/unity-best-practices/wiki/Best-Practices)
+- [Helpful Tips](https://github.com/ConficturaStudios/unity-best-practices/wiki/Helpful-Tips)
 
 Over time I plan to continue to refine and add to this wiki, especially in the Helpful Tips section, so be on the lookout for more content!
 
