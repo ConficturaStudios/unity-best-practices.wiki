@@ -10,4 +10,4 @@ Over time I plan to continue to refine and add to this wiki, especially in the H
 
 While the guidelines provided by this wiki are not mandatory for Unity users, it can be very helpful to adopt a specific code style and standards so that your work is consistently readable to others and matches the general standards for C# and Unity. Additionally, the best practices and helpful tips are provided to help expatiate development by answering common questions and providing information on topics that you may not already be familiar with as well as providing optimized ways of approaching common problems.
 
-For any questions or concerns, feel free to [open an issue](https://github.ncsu.edu/zmharri2/unity-best-practices/issues/new/choose) on this repository!
+For any questions or concerns, feel free to [open an issue](https://github.com/ConficturaStudios/unity-best-practices/issues/new/choose) on this repository!
